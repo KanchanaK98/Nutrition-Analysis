@@ -13,10 +13,10 @@ A modern, AI-powered nutrition analysis application that allows users to upload 
 
 ## Tech Stack
 
-- **Frontend**: React 18 with modern hooks
-- **Styling**: TailwindCSS with custom design system
-- **Build Tool**: Vite for fast development and building
-- **API Integration**: Fetch API for backend communication
-- **Responsive Design**: Mobile-first approach with TailwindCSS utilities
+- **Frontend**: React, Vite, TailwindCSS
+- **Backend**: n8n Workflow Automation
+- **AI Model**: Google Gemini LLM (via n8n AI Agent)
 
 **Note**: This is a frontend application. You'll need to implement or connect to a backend service that provides the actual AI-powered nutrition analysis functionality. 
+
+![n8n Agent Workflow](assets/n8n_Agent.png)
